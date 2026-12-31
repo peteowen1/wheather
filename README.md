@@ -1,4 +1,4 @@
-# wheather
+# wheather <img src="man/figures/logo.png" align="right" height="139" alt="wheather hex logo" />
 
 Was this summer actually better than last summer, or does it just feel that way?
 
